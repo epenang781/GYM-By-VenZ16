@@ -1,0 +1,5 @@
+body{margin:0;font-family:sans-serif;background:#0b0b0b;color:white;text-align:center}
+.auth{display:flex;flex-direction:column;justify-content:center;height:100vh}
+input,button{margin:6px;padding:12px;border-radius:8px;border:none}
+button{background:crimson;color:white}
+div{margin:10px;padding:10px;background:#1a1a1a;border-radius:8px}
